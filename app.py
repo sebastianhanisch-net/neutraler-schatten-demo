@@ -92,8 +92,8 @@ with st.expander("So funktioniert der Vergleich mit dem Schatten", expanded=True
     st.markdown(
         f"""
 1. Jede Welt läuft zweimal: **mit Auslese** und als **Schatten**, mit derselben Änderungsregel, aber ausgelosten Eltern.
-2. Das Maß zählt in beiden dasselbe. Nur was **über dem Schatten** liegt, soll etwas bedeuten. Ein einzelner Lauf entscheidet dabei wenig: Auch ganz
-   ohne Auslese liegt oft einer von zwei Läufen höher.
+2. Das Maß zählt in beiden dasselbe. Nur was **über dem Schatten** liegt, soll etwas bedeuten. Ein einzelner Lauf entscheidet dabei wenig: Auch von zwei
+   Läufen ganz ohne Auslese liegt der erste in 37 bis 59 von 100 Fällen höher.
 3. Was als lange oder häufig gilt, legt die **Schwelle** fest. {zaehlt}
 """
     )
@@ -161,7 +161,7 @@ with st.expander("🔬 Alle Maße und Schwellen"):
     decken = [r["welt"]["decke_ab"] + 1 for r in ev.daten()["laeufe"]["ziel"]]
     st.markdown(
         f"Das wandernde Ziel erreicht in allen 100 Läufen 32 Treffer, erstmals zwischen Generation {tausend(min(decken))} und {tausend(max(decken))}. "
-        "Anfangs klettert es viel schneller als die Treppe; danach kann es keinen neuen Höchststand mehr geben."
+        "Anfangs kommen seine Treffer schnell; danach kann es keinen neuen Höchststand mehr geben."
     )
 
 # --- Von Hand -------------------------------------------------------------------------------------------------------------------------------

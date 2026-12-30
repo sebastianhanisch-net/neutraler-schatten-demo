@@ -79,7 +79,7 @@ Daran sind die Zahlen oben zu messen:
 | Wanderndes Ziel (Treffer) | 30 | 31 | 0 (in keinem Lauf) |
 | sein Schatten | 19 | 21 | 1 (0 bis 6) |
 
-Das wandernde Ziel erreicht 32 Treffer in allen 100 Läufen, erstmals zwischen Generation 145 und 830. Anfangs klettert es viel schneller als die Treppe; danach
+Das wandernde Ziel erreicht 32 Treffer in allen 100 Läufen, erstmals zwischen Generation 145 und 830. Anfangs kommen seine Treffer schnell; danach
 kann es keinen neuen Höchststand mehr geben.
 
 **Ohne Teilen durch die Vielfalt** (nur zählen, wie viele Varianten das Alter a0 erreichen) liegt die Treppe bei 5 %, 1 % und 0,1 % in 14, 6 und 3 Läufen über
@@ -119,7 +119,7 @@ betreffen nur das Ziel.
   Regel ist hier selbst gewählt.
 * Welche Welt vorankommen kann, ist per Bauart festgelegt; beim Ziel ist nach 32 Treffern Schluss.
 * Gezählt werden ganze Erbgute, nicht einzelne Gene. Was mit Genen herauskäme, zeigt diese Demo nicht.
-* Ein einzelner Lauf entscheidet wenig: Auch ganz ohne Auslese liegt oft einer von zwei Läufen höher (Tabelle oben).
+* Ein einzelner Lauf entscheidet wenig: Auch von zwei Läufen ganz ohne Auslese liegt der erste in 37 bis 59 von 100 Fällen höher (Tabelle oben).
 * Änderungen kippen Bits, eine verschwundene Variante kann wiederkommen und zählt dann neu.
 * Kein Urteil über andere Modelle oder die Biosphäre; „Vorankommen“ heißt hier nur Stufe oder Treffer.
 
